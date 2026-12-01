@@ -101,7 +101,7 @@
       "powerbi-ps*/**/*.*": "powershell"
     },
     "ms.author": {
-      "powerbi-ps*/**/*.*": "mblythe"
+      "powerbi-ps*/**/*.*": "alexsadej"
     },
     "author": {
       "powerbi-ps*/**/*.*": "mgblythe"
